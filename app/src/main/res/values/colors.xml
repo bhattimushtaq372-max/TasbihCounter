@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Green Palette -->
+    <color name="green_base">#0B3D2E</color>
+    <color name="green_grad_start">#0F5A41</color>
+    <color name="green_grad_mid">#0A4230</color>
+    <color name="green_grad_end">#04251A</color>
+    <color name="green_dark_ring">#0A3A2A</color>
+    <color name="green_bottom_nav">#041F16</color>
+    <color name="green_splash">#05301F</color>
+
+    <!-- Gold Palette -->
+    <color name="gold">#E6C068</color>
+    <color name="gold_light">#F6DF9A</color>
+    <color name="gold_dark">#C99A2E</color>
+    <color name="gold_ball_highlight">#F8E6A8</color>
+    <color name="gold_tap_start">#F3D88A</color>
+
+    <!-- Text Colors -->
+    <color name="ink">#2A1D00</color>
+    <color name="ink_dark">#1D1400</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_light_green">#CFE0D6</color>
+    <color name="text_nav_inactive">#9FB8AD</color>
+
+    <!-- Indicator & Accent Colors -->
+    <color name="red_accent">#FF8A80</color>
+    <color name="red_ayah_dot">#FF7A59</color>
+    <color name="pink_birthday_dot">#FF9FB0</color>
+
+    <!-- Compatibility aliases -->
+    <color name="green">#0B3D2E</color>
+    <color name="green_dark">#041F16</color>
+    <color name="track">#1CFFFFFF</color>
+</resources>
